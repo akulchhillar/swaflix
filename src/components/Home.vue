@@ -51,17 +51,16 @@ async function runSearch() {
     include_adult: 'true',
     language: 'en-US',
   })
-  const url = `https://api.themoviedb.org/3/search/multi?${params}`
-  const tmdbToken = import.meta.env.VITE_TMDB_BEARER_TOKEN
+  
+  const url = `https://akulchhillar.pythonanywhere.com/get_tmdb_id?query=${trimmed}`
 
   const options = {
     method: 'GET',
-    signal: controller.signal,
     headers: {
       accept: 'application/json',
-      Authorization: `Bearer ${tmdbToken}`,
     },
   }
+
 
   try {
     const res = await fetch(url, options)
