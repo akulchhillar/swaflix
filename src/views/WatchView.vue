@@ -18,9 +18,9 @@ onMounted(() => {
   const id = mediaId.value
 
   if (type === 'movie') {
-    watchurl.value = `https://embed.vidrift.net/embed/movie/${id}?autoplay=0`
+    watchurl.value = `https://embed.vidrift.net/embed/movie/${id}?autoplay=0&download=1`
   } else {
-    watchurl.value = `https://embed.vidrift.net/embed/tv/${id}/1/1?autoplay=0`
+    watchurl.value = `https://embed.vidrift.net/embed/tv/${id}/1/1?autoplay=0&download=1`
   }
 })
 </script>
